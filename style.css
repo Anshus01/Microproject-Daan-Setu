@@ -1,0 +1,241 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #1f3a5f;
+  color: white;
+  padding: 10px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 26px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.nav a:hover {
+  color: #e3a72f;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #1f3a5f;
+  margin-top: 40px;
+}
+
+/* About section */
+.about {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-img {
+  width: 40%;
+  border-radius: 10px;
+}
+
+.btn {
+  background-color: #e3a72f;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #cf9420;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  gap: 20px;
+}
+
+.step {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  border-top: 4px solid #e3a72f;
+}
+
+/* Form */
+.form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.form input, .form textarea, .form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+.check input {
+  width: auto;
+}
+
+.check label {
+  display: inline;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+.form .btn {
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  background-color: #1f3a5f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+/* For mobile */
+@media (max-width: 700px) {
+  .about, .steps {
+    flex-direction: column;
+  }
+  .about-img {
+    width: 100%;
+  }
+  .nav {
+    display: none;
+  }
+}
+
+/* ---------- Effects ---------- */
+
+/* Smooth scrolling when clicking menu links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Page sections fade in when the page opens */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about, .steps, .form {
+  animation: fadeUp 0.8s ease;
+}
+
+/* Button grows a little on hover */
+.btn {
+  display: inline-block;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Step cards lift up on hover */
+.step {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.step:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Menu links get an underline that slides in */
+.nav a {
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #e3a72f;
+  transition: width 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* Input boxes glow when you click on them */
+.form input, .form textarea, .form select {
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form input:focus, .form textarea:focus, .form select:focus {
+  outline: none;
+  border-color: #1f3a5f;
+  box-shadow: 0 0 5px rgba(31, 58, 95, 0.4);
+}
+
+/* Image zooms slightly on hover */
+.about-img {
+  transition: transform 0.3s;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* Turn off animations for people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

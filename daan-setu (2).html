@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daan Setu - Food and Clothes Donation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <h1 class="logo">Daan Setu</h1>
+    <div class="nav">
+      <a href="#about">About</a>
+      <a href="#how">How it works</a>
+      <a href="#donate">Donate</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- About section -->
+    <div class="about" id="about">
+      <div class="about-text">
+        <h2>Donate food and clothes to people in need</h2>
+        <p>Do you have extra food after a function or clothes that you don't wear anymore? Don't throw them away. Fill the form below and we will come to your house to pick them up. We give them to shelters and needy families.</p>
+        <p><b>Pickup is free!</b> Cooked food is picked up on the same day.</p>
+        <a href="#donate" class="btn">Donate Now</a>
+      </div>
+      <img src="donate.jpg" alt="People donating food and clothes" class="about-img" onerror="this.style.display='none'">
+    </div>
+
+    <!-- How it works -->
+    <h2 id="how">How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>1. Fill the form</h3>
+        <p>Enter your details and the things you want to donate.</p>
+      </div>
+      <div class="step">
+        <h3>2. We call you</h3>
+        <p>Our team will call you and fix a pickup time.</p>
+      </div>
+      <div class="step">
+        <h3>3. We deliver</h3>
+        <p>We take your donation to shelters and needy people.</p>
+      </div>
+    </div>
+
+    <!-- Donation form -->
+    <h2 id="donate">Donation Form</h2>
+    <form class="form" id="donateForm">
+
+      <!-- Web3Forms settings -->
+      <input type="hidden" name="access_key" value="9b573688-7b6e-4fc1-b0f9-07b4418021c5">
+      <input type="hidden" name="subject" value="New donation from Daan Setu website">
+
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" name="name">
+
+      <label for="phone">Mobile Number *</label>
+      <input type="text" id="phone" name="phone" maxlength="10">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+
+      <label for="address">Address *</label>
+      <textarea id="address" name="address" rows="3"></textarea>
+
+      <label for="city">City *</label>
+      <input type="text" id="city" name="city">
+
+      <label for="pincode">Pincode *</label>
+      <input type="text" id="pincode" name="pincode" maxlength="6">
+
+      <label for="date">Pickup Date *</label>
+      <input type="date" id="date" name="pickup_date">
+
+      <label for="time">Pickup Time</label>
+      <select id="time" name="pickup_time">
+        <option>Morning (9 am - 12 pm)</option>
+        <option>Afternoon (12 pm - 4 pm)</option>
+        <option>Evening (4 pm - 8 pm)</option>
+      </select>
+
+      <label>What are you donating? *</label>
+      <div class="check">
+        <input type="checkbox" id="food" name="food" value="Yes"> <label for="food">Food</label>
+        <input type="checkbox" id="clothes" name="clothes" value="Yes"> <label for="clothes">Clothes</label>
+      </div>
+
+      <label for="items">Items and quantity *</label>
+      <textarea id="items" name="items" rows="4" placeholder="Example: Rice 5 kg, Shirts 4"></textarea>
+
+      <label for="message">Any other message</label>
+      <textarea id="message" name="message" rows="2"></textarea>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>Daan Setu - College project by Student 1 and Student 2</p>
+    <p>This project supports SDG 2 (Zero Hunger), SDG 1 (No Poverty) and SDG 12 (Responsible Consumption and Production).</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
